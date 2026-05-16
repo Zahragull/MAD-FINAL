@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "f4846687-3ffc-4080-ad88-3afdc9dd826a"
+      }
+    },
+    "android": {
+      "package": "com.zahragull.reactproject"
+    }
+  }
+}
